@@ -1,0 +1,14 @@
+# Ignore secrets, local env, editor files, and generated CAD/render outputs.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
