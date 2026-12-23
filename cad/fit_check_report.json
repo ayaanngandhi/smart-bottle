@@ -1,0 +1,84 @@
+{
+  "units": "mm",
+  "parts": {
+    "display": {
+      "min": [
+        -33.27,
+        -28.9,
+        0.0
+      ],
+      "max": [
+        33.27,
+        28.9,
+        15.2
+      ],
+      "size": [
+        66.55,
+        57.8,
+        15.2
+      ]
+    },
+    "radxa_zero_3w": {
+      "min": [
+        -32.51,
+        -28.9,
+        17.2
+      ],
+      "max": [
+        32.5,
+        2.61,
+        30.18
+      ],
+      "size": [
+        65.02,
+        31.51,
+        12.98
+      ]
+    },
+    "battery_105050": {
+      "min": [
+        -27.0,
+        -25.25,
+        32.18
+      ],
+      "max": [
+        27.0,
+        25.25,
+        42.38
+      ],
+      "size": [
+        54.0,
+        50.5,
+        10.2
+      ]
+    }
+  },
+  "assembly": {
+    "min": [
+      -33.27,
+      -28.9,
+      0.0
+    ],
+    "max": [
+      33.27,
+      28.9,
+      42.38
+    ],
+    "size": [
+      66.55,
+      57.8,
+      42.38
+    ]
+  },
+  "vertical_gaps_mm": {
+    "display_to_radxa": 2.0,
+    "radxa_to_battery": 2.0
+  },
+  "within_70x70_footprint": true,
+  "notes": [
+    "Display model: official Waveshare 2.8inch HDMI LCD (H) STEP (3D Drawing).",
+    "Radxa model: official Radxa ZERO 3W 3D STEP (includes GPIO header, z -4.48..8.5).",
+    "Battery model is a dimensional envelope only, not a manufacturer drawing.",
+    "Display + Radxa + battery stack height is 42.38 mm with 2 mm gaps; enclosure walls add more."
+  ]
+}

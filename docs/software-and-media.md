@@ -1,10 +1,16 @@
 # Software and media compatibility
 
-Status: feature targets only; no target-board app test has been completed.
+Status: feature targets + desktop review (2026-12-23); no target-board app test has been completed.
 
 ## Operating system
 
-Radxa's download page lists an Android 11 image for ZERO 3 W/E.[1] That listing does not establish current maintenance, Android 14 availability, Play Store/GMS inclusion, Play Protect certification, or compatibility with this LCD/touch assembly. Confirm exact image build and source, boot it on the exact board, and record build fingerprint and update state.
+Radxa's download page lists one image: **Radxa Zero 3 W/E Android 11**, linked to release `radxa-zero3-we-android11-rkr12-20240111` (zip ≈ 797 MB, release note: "add AIC8800 support").[1] That listing does not establish current maintenance, Android 14 availability, Play Store/GMS inclusion, Play Protect certification, or compatibility with this LCD/touch assembly. Confirm exact image build and source, boot it on the exact board, and record build fingerprint and update state.
+
+Radxa's older ZERO Android preparation page says HDMI output resolution follows the monitor (the board adapts to the monitor's resolution); the ZERO 3 Android preparation page does not document a resolution selector. That conflicts with the Waveshare display requirement to explicitly set **480 × 640** (RPi config uses custom 480×640@60 timings; "otherwise the LCD screen will not work") and Waveshare documents no Android/Radxa support. Treat display mode lock as a Gate A bench test.[1]
+
+## Audio
+
+- Radxa ZERO 3W has no 3.5 mm jack; the Waveshare display has no speaker. Audio path is **Bluetooth 5.4** or a USB-C audio dongle. Do not assume HDMI audio has an output.
 
 ## Google Play and integrity
 

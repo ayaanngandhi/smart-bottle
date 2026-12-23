@@ -1,6 +1,6 @@
 # Budget and purchase checklist
 
-Status: planning baseline only. No part is approved to purchase; seller snapshots may be stale.
+Status: planning baseline only. No part is approved to purchase; seller snapshots are stale (captured before 2026-12-23) and must be rechecked.
 
 ## Captured price/status observations
 
@@ -12,11 +12,13 @@ Status: planning baseline only. No part is approved to purchase; seller snapshot
 
 These are observations from captured listing pages, not current quotes. The two battery listings are not proven dimensionally or electrically interchangeable.
 
+**2026-12-23 compatibility review:** the 3000 mAh 105050 cell is probably under-rated for a 5 V/2 A (or ≥15 W recommended) Radxa load; do not purchase a cell until the power design and a datasheet with continuous discharge rating are settled. See `compatibility-review.md` §4.3 and `power-and-safety.md`.
+
 ## Costs still missing
 
 - Shipping, GST/import costs, payment and currency conversion.
-- HDMI/USB adapters and short flexible cables.
-- Exact cell selected from a traceable source; protection and charger/power-path/regulator design.
+- Micro HDMI (male) → HDMI (male) cable, USB-C to USB-C cable, and any powered hub/EDID adapter needed for display/touch.
+- Exact cell selected from a traceable source; protection and charger/power-path/5 V boost design.
 - Fuel gauge/telemetry, switch, wiring, PCB, fuse, connectors, fasteners, enclosure materials, print iterations, tools, and measurement equipment.
 - Replacement parts and failed-prototype allowance.
 
